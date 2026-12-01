@@ -15,8 +15,18 @@ const headers = {
   'user-agent': 'profile-stats',
 }
 
-async function rest(path) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+// La búsqueda tiene un límite secundario que salta con ráfagas: si responde
+// 403 o 429 se espera lo que diga `retry-after` (o un minuto) y se repite.
+async function rest(path, attempt = 1) {
   const res = await fetch(`https://api.github.com/${path}`, { headers })
+  if ((res.status === 403 || res.status === 429) && attempt <= 5) {
+    const wait = Number(res.headers.get('retry-after')) || 60
+    console.log(`límite de peticiones, espero ${wait} s (intento ${attempt})`)
+    await sleep(wait * 1000)
+    return rest(path, attempt + 1)
+  }
   if (!res.ok) throw new Error(`${path}: ${res.status} ${await res.text()}`)
   return res.json()
 }
@@ -32,8 +42,11 @@ async function graphql(query) {
   return body.data
 }
 
-const count = async (kind, q) =>
-  (await rest(`search/${kind}?per_page=1&q=${encodeURIComponent(q)}`)).total_count
+// Una búsqueda cada 3 s: 15 búsquedas caben de sobra en las 30 por minuto.
+const count = async (kind, q) => {
+  await sleep(3000)
+  return (await rest(`search/${kind}?per_page=1&q=${encodeURIComponent(q)}`)).total_count
+}
 
 // --- datos -----------------------------------------------------------------
 
