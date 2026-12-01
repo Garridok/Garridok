@@ -1,7 +1,3 @@
-Soy Antonio y programo desde Huelva.
-
-Casi todo mi tiempo va a [SafeOnuba](https://safeonuba.com): relojes y móviles que avisan si a un trabajador le pasa algo en planta, y el panel desde el que lo ve la sala de control.
-
 Trabajo sobre todo en repos privados, así que dejo aquí las cuentas:
 
 <!-- cifras -->
