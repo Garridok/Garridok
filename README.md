@@ -1,24 +1,19 @@
-### Antonio Garrido · full-stack developer in Huelva, Spain
+Soy Antonio y programo desde Huelva.
 
-I build [**SafeOnuba**](https://safeonuba.com), a connected-worker safety platform for industrial sites: wearables and phones that report position, SOS and falls, and a live control-room panel with geofences, alerts, and evacuation roll call.
+Casi todo mi tiempo va a [SafeOnuba](https://safeonuba.com): relojes y móviles que avisan si a un trabajador le pasa algo en planta, y el panel desde el que lo ve la sala de control.
 
-Most of my work lives in private repositories, so the numbers below are generated from the API by a [small script](scripts/stats.mjs) in this repo. Aggregates only.
+Trabajo sobre todo en repos privados, así que dejo aquí las cuentas:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="Commit, pull request and language statistics, private repositories included" width="840">
-</picture>
+<!-- cifras -->
+| | Commits | PR |
+|---|--:|--:|
+| 2026 | 1.965 | 795 |
+| 2025 | 350 | 6 |
+| 2024 | 74 | 0 |
+| Antes | 120 | 0 |
+| Total | 2.509 | 801 |
 
-#### What I'm working on
+De las 801 PR, 784 están mergeadas.
+<!-- /cifras -->
 
-- **Panel** — Next.js (App Router), TypeScript, Tailwind, MapLibre. Real-time map, zone editor, alert triage, evacuation and roll call.
-- **Database as the engine** — Postgres on Supabase with PostGIS, row-level security, and `pg_cron`. Alert rules, geofence checks and data retention run in SQL, with a test suite that rebuilds the schema from zero in CI.
-- **Devices** — Kotlin and Jetpack Compose for Wear OS and Android: offline-first queue on disk, adaptive GPS sampling, fall detection, kiosk mode.
-- **Public API** — Hono and OpenAPI, signed webhooks, per-client sandbox.
-- **Ops and security** — GitHub Actions, three environments on a VPS behind nginx, CSP, MFA and Entra ID sign-in, pre-pentest hardening.
-
-#### Also
-
-Client work at ConectaK (web and mobile, React Native). Earlier: Terraform and CI/CD on Azure.
-
-[safeonuba.com](https://safeonuba.com)
+TypeScript, Postgres y Kotlin.
