@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="2,507 commits, 801 pull requests, 98% merged, across 14 repositories">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .num { font-size: 30px; font-weight: 600; fill: #e6edf3; font-variant-numeric: tabular-nums; }
+    .lbl { font-size: 12px; fill: #8b949e; }
+    .tick { font-size: 10px; fill: #8b949e; }
+    .head { font-size: 12px; fill: #8b949e; letter-spacing: 0.06em; text-transform: uppercase; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="299" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="28" y="34" class="head">All time · private work included</text>
+  <text x="404" y="34" class="head">Commits per month · last 12 months</text>
+  <text x="28" y="78" class="num">2,507</text>
+  <text x="28" y="98" class="lbl">Commits</text>
+  <text x="198" y="78" class="num">801</text>
+  <text x="198" y="98" class="lbl">Pull requests</text>
+  <text x="28" y="150" class="num">98%</text>
+  <text x="28" y="170" class="lbl">Merged</text>
+  <text x="198" y="150" class="num">14</text>
+  <text x="198" y="170" class="lbl">Repositories</text>
+  <rect x="404.0" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="404.0" y="163.5" width="26.3" height="12.5" rx="3" fill="#3fb950"><title>Jan: 39 commits</title></rect>
+  <text x="417.2" y="192" class="tick" text-anchor="middle">J</text>
+  <rect x="438.3" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="438.3" y="141.0" width="26.3" height="35.0" rx="3" fill="#3fb950"><title>Feb: 109 commits</title></rect>
+  <text x="451.5" y="192" class="tick" text-anchor="middle">F</text>
+  <rect x="472.7" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="472.7" y="120.5" width="26.3" height="55.5" rx="3" fill="#3fb950"><title>Mar: 173 commits</title></rect>
+  <text x="485.8" y="192" class="tick" text-anchor="middle">M</text>
+  <rect x="507.0" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="507.0" y="125.6" width="26.3" height="50.4" rx="3" fill="#3fb950"><title>Apr: 157 commits</title></rect>
+  <text x="520.2" y="192" class="tick" text-anchor="middle">A</text>
+  <rect x="541.3" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="541.3" y="98.7" width="26.3" height="77.3" rx="3" fill="#3fb950"><title>May: 241 commits</title></rect>
+  <text x="554.5" y="192" class="tick" text-anchor="middle">M</text>
+  <rect x="575.7" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="575.7" y="154.8" width="26.3" height="21.2" rx="3" fill="#3fb950"><title>Jun: 66 commits</title></rect>
+  <text x="588.8" y="192" class="tick" text-anchor="middle">J</text>
+  <rect x="610.0" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="610.0" y="152.6" width="26.3" height="23.4" rx="3" fill="#3fb950"><title>Jul: 73 commits</title></rect>
+  <text x="623.2" y="192" class="tick" text-anchor="middle">J</text>
+  <rect x="644.3" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="644.3" y="154.2" width="26.3" height="21.8" rx="3" fill="#3fb950"><title>Aug: 68 commits</title></rect>
+  <text x="657.5" y="192" class="tick" text-anchor="middle">A</text>
+  <rect x="678.7" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="678.7" y="56.0" width="26.3" height="120.0" rx="3" fill="#3fb950"><title>Sep: 374 commits</title></rect>
+  <text x="691.8" y="192" class="tick" text-anchor="middle">S</text>
+  <rect x="713.0" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="713.0" y="65.9" width="26.3" height="110.1" rx="3" fill="#3fb950"><title>Oct: 343 commits</title></rect>
+  <text x="726.2" y="192" class="tick" text-anchor="middle">O</text>
+  <rect x="747.3" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="747.3" y="73.3" width="26.3" height="102.7" rx="3" fill="#3fb950"><title>Nov: 320 commits</title></rect>
+  <text x="760.5" y="192" class="tick" text-anchor="middle">N</text>
+  <rect x="781.7" y="56" width="26.3" height="120" rx="3" fill="#21262d"/>
+  <rect x="781.7" y="176.0" width="26.3" height="0.0" rx="3" fill="#3fb950"><title>Dec: 0 commits</title></rect>
+  <text x="794.8" y="192" class="tick" text-anchor="middle">D</text>
+  <rect x="28.0" y="232" width="486.9" height="8" rx="2" fill="#3178c6"/>
+  <rect x="516.9" y="232" width="179.3" height="8" rx="2" fill="#f1e05a"/>
+  <rect x="698.3" y="232" width="76.9" height="8" rx="2" fill="#336790"/>
+  <rect x="777.2" y="232" width="18.4" height="8" rx="2" fill="#A97BFF"/>
+  <rect x="797.6" y="232" width="6.9" height="8" rx="2" fill="#e34c26"/>
+  <rect x="806.5" y="232" width="3.5" height="8" rx="2" fill="#663399"/>
+  <circle cx="32" cy="262" r="4" fill="#3178c6"/>
+  <text x="42" y="266" class="lbl">TypeScript 62%</text>
+  <circle cx="156.39999999999998" cy="262" r="4" fill="#f1e05a"/>
+  <text x="166.39999999999998" y="266" class="lbl">JavaScript 23%</text>
+  <circle cx="280.79999999999995" cy="262" r="4" fill="#336790"/>
+  <text x="290.79999999999995" y="266" class="lbl">PLpgSQL 9.9%</text>
+  <circle cx="391.99999999999994" cy="262" r="4" fill="#A97BFF"/>
+  <text x="401.99999999999994" y="266" class="lbl">Kotlin 2.6%</text>
+  <circle cx="496.5999999999999" cy="262" r="4" fill="#e34c26"/>
+  <text x="506.5999999999999" y="266" class="lbl">HTML 1.1%</text>
+  <circle cx="587.9999999999999" cy="262" r="4" fill="#663399"/>
+  <text x="597.9999999999999" y="266" class="lbl">CSS 0.7%</text>
+  <text x="812" y="286" class="tick" text-anchor="end">Updated 2026-12-01</text>
+</svg>
